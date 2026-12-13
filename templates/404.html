@@ -1,8 +1,7 @@
 {% extends "base.html" %}
 {% block content %}
 <div class="card" style="text-align:center; padding:60px;">
-    <h1 style="color:#c62828;">404</h1>
-    <p>哎呀，你访问的活动不存在或已被删除。</p>
-    <a class="btn" href="{{ url_for('index') }}">返回活动列表</a>
-</div>
+    <h2>哎呀，这个页面走丢了 ??</h2>
+<p>你访问的页面可能已被移动或删除，别担心。</p>
+<p>你可以<a href="{{ url_for('index') }}">点这里回到首页</a>，或者去活动列表看看。</p>
 {% endblock %}
